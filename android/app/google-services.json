@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "801119846221",
+    "project_id": "fir-idn-training",
+    "storage_bucket": "fir-idn-training.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:801119846221:android:2060f0d796b96dd6a0c104",
+        "android_client_info": {
+          "package_name": "com.example.firebase_idn"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTKQoCFzzSRjXpYEbzuirRIjb618RZqvM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
